@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Browse Jobs - CareerCrafter</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="../index.html">CareerCrafter</a>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item">
+                    <a href="../index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="jobs.html" class="nav-link active">Browse Jobs</a>
+                </li>
+                <li class="nav-item">
+                    <a href="../index.html#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item" id="authNav">
+                    <a href="login.html" class="nav-link login-btn">Login</a>
+                </li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Jobs Page Container -->
+    <div class="jobs-page-container">
+        <div style="display: grid; grid-template-columns: 250px 1fr; gap: 30px;">
+            <!-- Sidebar Filter -->
+            <div>
+                <div class="filter-section">
+                    <div class="filter-title">Filters</div>
+                    
+                    <div class="filter-group">
+                        <label>Search Query</label>
+                        <input type="text" id="searchQuery" placeholder="Job title, skills...">
+                    </div>
+
+                    <div class="filter-group">
+                        <label for="filterJobType">Job Type</label>
+                        <select id="filterJobType">
+                            <option value="all">All Types</option>
+                            <option value="Full-time">Full-time</option>
+                            <option value="Part-time">Part-time</option>
+                            <option value="Contract">Contract</option>
+                        </select>
+                    </div>
+
+                    <div class="filter-group">
+                        <label for="filterSalary">Minimum Salary</label>
+                        <select id="filterSalary">
+                            <option value="">Any</option>
+                            <option value="80000">80,000+</option>
+                            <option value="100000">100,000+</option>
+                            <option value="120000">120,000+</option>
+                        </select>
+                    </div>
+
+                    <div class="filter-group">
+                        <label for="filterLocation">Location</label>
+                        <input type="text" id="filterLocation" placeholder="City or state...">
+                    </div>
+
+                    <button class="filter-btn" onclick="applyJobsFilter()">Apply Filters</button>
+                </div>
+            </div>
+
+            <!-- Jobs Listing -->
+            <div>
+                <h1 style="margin-bottom: 30px; color: var(--text-dark);">Find Your Perfect Job</h1>
+                <div class="jobs-grid" id="jobsList">
+                    <!-- Jobs will be populated by JavaScript -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>About</h4>
+                    <ul>
+                        <li><a href="#">About CareerCrafter</a></li>
+                        <li><a href="#">Our Mission</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>For Users</h4>
+                    <ul>
+                        <li><a href="jobs.html">Browse Jobs</a></li>
+                        <li><a href="dashboard.html">My Applications</a></li>
+                        <li><a href="#">Profile</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>For Companies</h4>
+                    <ul>
+                        <li><a href="#">Post a Job</a></li>
+                        <li><a href="#">Employer Plans</a></li>
+                        <li><a href="#">Browse Resumes</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Email: info@careercrafter.com</p>
+                    <p>Phone: +1-800-CAREER-1</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 CareerCrafter. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>

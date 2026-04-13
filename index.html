@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerCrafter | Job Portal</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">CareerCrafter</a>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link active">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="pages/jobs.html" class="nav-link">Browse Jobs</a>
+                </li>
+                <li class="nav-item">
+                    <a href="pages/dashboard.html" class="nav-link">Dashboard</a>
+                </li>
+                <li class="nav-item" id="authNav"></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="container hero-content">
+            <h1>Find your next opportunity in tech.</h1>
+            <p>CareerCrafter connects ambitious job seekers with top companies, fast. Search, apply, and track your applications in one polished portal.</p>
+            <div class="hero-search">
+                <input id="heroSearch" class="search-input" type="text" placeholder="Search jobs, companies, or locations">
+                <button class="search-btn" onclick="searchJobs()">Search Jobs</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="featured-jobs">
+        <div class="container">
+            <h2>Featured Jobs</h2>
+            <div class="jobs-grid" id="featuredJobs"></div>
+        </div>
+    </section>
+
+    <section class="how-it-works" id="about">
+        <div class="container">
+            <h2>How CareerCrafter Works</h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Search open roles</h3>
+                    <p>Browse curated jobs in software, design, product, and operations with powerful search filters.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Apply in seconds</h3>
+                    <p>Create an account, review job details, and submit applications quickly from one place.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Track your progress</h3>
+                    <p>See your application history, status updates, and dashboard insights after login.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="stats">
+        <div class="container">
+            <div class="stat">
+                <h3>120+</h3>
+                <p>Live job listings</p>
+            </div>
+            <div class="stat">
+                <h3>15+</h3>
+                <p>Top hiring companies</p>
+            </div>
+            <div class="stat">
+                <h3>3 min</h3>
+                <p>Average apply time</p>
+            </div>
+            <div class="stat">
+                <h3>100%</h3>
+                <p>Free for job seekers</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta">
+        <div class="container">
+            <h2>Ready to take the next step?</h2>
+            <p>Sign up for free and start applying to roles that fit your goals.</p>
+            <a href="pages/register.html" class="cta-btn">Create account</a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>About</h4>
+                    <ul>
+                        <li><a href="#about">How it works</a></li>
+                        <li><a href="#">Our mission</a></li>
+                        <li><a href="#">Support</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="pages/jobs.html">Browse Jobs</a></li>
+                        <li><a href="pages/dashboard.html">Dashboard</a></li>
+                        <li><a href="pages/login.html">Login</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Email: support@careercrafter.com</p>
+                    <p>Phone: +1 (800) 123-4567</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 CareerCrafter. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
